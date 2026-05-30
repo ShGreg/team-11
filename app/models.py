@@ -52,7 +52,6 @@ _DEMO_ANSWERS_QUEUE: list[str] = [
 
 
 def process_risk_detection(
-    llm_client: LLMClient,  # noqa: ARG001
     messages: str,  # noqa: ARG001
 ) -> dict[str, typing.Any] | None:
     """Демо-заглушка: первые 5 запросов получают фейковую категорию, дальше None."""
