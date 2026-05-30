@@ -57,7 +57,7 @@ def process_risk_detection(
 ) -> dict[str, typing.Any] | None:
     """Демо-заглушка: первые 5 запросов получают фейковую категорию, дальше None."""
     try:
-        category = _DEMO_ANSWERS_QUEUE[0]
+        category = "policy_manipulation"
     except IndexError:
         return None
     return {"category": category}
